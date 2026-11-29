@@ -47,6 +47,7 @@ footer{padding:28px 0;border-top:1px solid #ffffff18;color:#9b8589;font-size:11p
  function start(){audio();musicOn=true;step=0;musicTimer=setInterval(()=>{if(!musicOn)return;const n=notes[step%notes.length];tone(n,1.05,.055,'sine');if(step%4===0)tone(n/2,1.7,.045,'triangle');step++},850);musicToggle.textContent='♫ MÜZİK: AÇIK';musicToggle.setAttribute('aria-pressed','true')}
  function stop(){musicOn=false;if(musicTimer)clearInterval(musicTimer);musicTimer=null;musicToggle.textContent='♫ MÜZİK: KAPALI';musicToggle.setAttribute('aria-pressed','false')}
  const musicToggle=document.getElementById('musicToggle');musicToggle.addEventListener('click',()=>musicOn?stop():start());
+ document.addEventListener('pointerdown',event=>{if(event.target!==musicToggle&&!musicOn)start()},{once:true});
 })();
 </script>
 </body></html>
