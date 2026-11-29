@@ -13,9 +13,25 @@ header{height:78px;display:flex;align-items:center;justify-content:space-between
 .section{padding:90px 0;border-top:1px solid #ffffff12}.section-head{text-align:center;max-width:650px;margin:0 auto 42px}.section h2{font:800 clamp(30px,4vw,48px) Georgia,serif;color:#f1c16a;margin:12px 0}.section-head p{color:var(--muted);line-height:1.8}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:28px;background:linear-gradient(145deg,#310b16,#1c060c);border:1px solid #602333;min-height:190px}.card .num{font:italic 30px Georgia;color:#a64b4e}.card h3{font:700 21px Georgia;color:#f4d39b;margin:16px 0 9px}.card p{color:#bda4a3;line-height:1.7;font-size:13px}.story{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.story-art{border:1px solid #6a2935;background:linear-gradient(145deg,#4b0d1d,#1c050b);padding:30px;min-height:300px;display:grid;place-items:center}.story-art svg{width:100%;max-width:320px}.story-copy p{color:#c5acad;line-height:1.9}.status{display:inline-flex;align-items:center;gap:9px;color:#f0c875;border:1px solid #75452d;padding:9px 13px;font-size:11px;letter-spacing:.1em}.dot{width:7px;height:7px;border-radius:50%;background:#e5a943;box-shadow:0 0 12px #e5a943}
 footer{padding:30px 0;border-top:1px solid #ffffff12;color:#907b7e;font-size:11px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:#d7ac62;letter-spacing:.12em}
 @media(max-width:760px){.nav{display:none}.hero{grid-template-columns:1fr;padding:55px 0 50px;text-align:center}.hero p{margin-left:auto;margin-right:auto}.actions{justify-content:center}.hero-art{min-height:360px;grid-row:1}.king-svg{max-width:360px}.seal{right:0;bottom:0}.cards{grid-template-columns:1fr}.story{grid-template-columns:1fr;gap:25px}.section{padding:65px 0}}
+
+/* tactile 3D controls */
+.btn,.nav-cta,.sound-toggle,.cookie-action{position:relative;transform:translateY(0);box-shadow:0 5px 0 #754018,0 8px 18px #0008;transition:transform .12s,box-shadow .12s,filter .12s;cursor:pointer}
+.btn.secondary{box-shadow:0 5px 0 #3a1b22,0 8px 18px #0008}
+.btn:active,.nav-cta:active,.sound-toggle:active,.cookie-action:active{transform:translateY(4px);box-shadow:0 1px 0 #754018,0 3px 8px #0008}
+.nav a,.card{transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-5px);box-shadow:0 12px 25px #0006}
+.sound-toggle{position:fixed;right:20px;bottom:20px;z-index:20;border:1px solid #d19a43;border-radius:50px;padding:13px 17px;background:linear-gradient(145deg,#ffe09a,#c47c25);color:#21070b;font-weight:900;font-size:12px}
+.cookie-banner{position:fixed;z-index:30;left:20px;right:20px;bottom:82px;margin:auto;max-width:760px;background:linear-gradient(145deg,#35101b,#19060c);border:1px solid #9a6337;box-shadow:0 15px 50px #000b;padding:20px 22px;display:none}
+.cookie-banner.show{display:block}.cookie-banner h3{margin:0 0 8px;color:#f4c66f;font:700 19px Georgia}.cookie-banner p{margin:0 0 15px;color:#d2babb;font-size:12px;line-height:1.65}.cookie-actions{display:flex;gap:10px;flex-wrap:wrap}.cookie-action{border:1px solid #b9823d;background:linear-gradient(145deg,#f6ce7a,#c88934);color:#21070b;padding:10px 15px;font-weight:800;font-size:11px}.cookie-action.muted{background:#260912;color:#f1d3a0;border-color:#73402d}
+@media(max-width:520px){.sound-toggle{right:12px;bottom:12px}.cookie-banner{left:10px;right:10px;bottom:70px;padding:16px}}
 </style>
 </head>
 <body>
+<button class="sound-toggle" id="musicToggle" type="button" aria-pressed="false">♫ MÜZİK: KAPALI</button>
+<section class="cookie-banner" id="cookieBanner" aria-label="Çerez tercihleri">
+<h3>Krallığa giriş yapmadan önce…</h3>
+<p>Bu site, çerez tercihini hatırlamak için tarayıcının yerel depolamasını kullanır. Analitik veya reklam çerezleri şu anda kullanılmıyor.</p>
+<div class="cookie-actions"><button class="cookie-action" id="acceptCookies">KABUL ET</button><button class="cookie-action muted" id="rejectCookies">ZORUNLU OLANLAR</button><button class="cookie-action muted" id="cookieSettings">TERCİHLERİ YÖNET</button></div>
+</section>
 <header class="wrap"><a class="brand" href="#"><span class="brand-mark"><svg viewBox="0 0 40 40" fill="none"><path d="M5 29 8 10l9 8 3-13 4 13 9-8 2 19H5Z" fill="#eab34c" stroke="#140308" stroke-width="2.5"/><path d="M9 30h22" stroke="#f9d98c" stroke-width="3"/></svg></span>KING OF KINGS</a><nav class="nav"><a href="#world">EVREN</a><a href="#features">ÖZELLİKLER</a><a href="#about">HAKKINDA</a></nav><a class="nav-cta" href="#about">KEŞFET</a></header>
 <main>
 <section class="wrap hero"><div><div class="eyebrow">BİR TAHT. SAYISIZ EFSANE.</div><h1>KING OF<span> KINGS</span></h1><p>Krallığın kaderi henüz yazılmadı. Gücünü topla, kendi hikâyeni oluştur ve tahtın gerçek sahibinin kim olduğunu göster.</p><div class="actions"><a class="btn" href="#world">OYUNU KEŞFET <span aria-hidden="true">&nbsp;↗</span></a><a class="btn secondary" href="#about">DAHA FAZLA BİLGİ</a></div></div>
@@ -25,4 +41,35 @@ footer{padding:30px 0;border-top:1px solid #ffffff12;color:#907b7e;font-size:11p
 <section class="section" id="about"><div class="wrap section-head"><div class="eyebrow">KING OF KINGS</div><h2>Tahtın sahibi olmaya hazır mısın?</h2><p>Yeni duyurular ve oyunla ilgili bilgiler yakında burada.</p><a class="btn" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">BAŞA DÖN ↑</a></div></section>
 </main>
 <footer><div class="wrap foot"><strong>KING OF KINGS</strong><span>© 2026 King of Kings. Tüm hakları saklıdır.</span><span>Bir krallık, tek hükümdar.</span></div></footer>
+
+<script>
+(()=>{
+ const banner=document.getElementById('cookieBanner');
+ const saved=localStorage.getItem('kok-cookie-choice');
+ if(!saved) banner.classList.add('show');
+ function choose(value){localStorage.setItem('kok-cookie-choice',value);banner.classList.remove('show')}
+ document.getElementById('acceptCookies').addEventListener('click',()=>choose('accepted'));
+ document.getElementById('rejectCookies').addEventListener('click',()=>choose('necessary-only'));
+ document.getElementById('cookieSettings').addEventListener('click',()=>{banner.classList.remove('show');alert('Şu anda yalnızca zorunlu tercih kaydı kullanılıyor. İsteğe bağlı analiz/reklam çerezleri etkin değil.')});
+ // Short UI sound, generated locally; no external audio file or network request.
+ let audioCtx=null,musicTimer=null,musicOn=false,step=0;
+ function context(){if(!audioCtx) audioCtx=new (window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==='suspended')audioCtx.resume();return audioCtx}
+ function tone(freq,duration=.09,volume=.035,type='sine',delay=0){
+  const c=context(),o=c.createOscillator(),g=c.createGain(),t=c.currentTime+delay;
+  o.type=type;o.frequency.setValueAtTime(freq,t);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(volume,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+duration);o.connect(g);g.connect(c.destination);o.start(t);o.stop(t+duration+.02);
+ }
+ function clickSound(){try{tone(520,.055,.025,'triangle');tone(780,.07,.018,'sine',.035)}catch(e){}}
+ document.querySelectorAll('a,button').forEach(el=>el.addEventListener('click',()=>{if(el.id!=='musicToggle')clickSound()}));
+ const notes=[196,246.94,293.66,369.99,293.66,246.94,220,293.66];
+ function startMusic(){
+  const c=context();musicOn=true;step=0;
+  musicTimer=setInterval(()=>{if(!musicOn)return;const n=notes[step%notes.length];tone(n,1.05,.012,'sine');if(step%4===0)tone(n/2,1.7,.018,'triangle');step++},850);
+  document.getElementById('musicToggle').textContent='♫ MÜZİK: AÇIK';
+  document.getElementById('musicToggle').setAttribute('aria-pressed','true');
+ }
+ function stopMusic(){musicOn=false;if(musicTimer)clearInterval(musicTimer);musicTimer=null;document.getElementById('musicToggle').textContent='♫ MÜZİK: KAPALI';document.getElementById('musicToggle').setAttribute('aria-pressed','false')}
+ document.getElementById('musicToggle').addEventListener('click',()=>{if(musicOn)stopMusic();else startMusic()});
+ // Browsers block audible autoplay; start only after the visitor's explicit click.
+})();
+</script>
 </body></html>
