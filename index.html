@@ -1,136 +1,222 @@
 <!doctype html>
-<html lang="tr"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17070b">
-<meta name="description" content="King of Kings resmî oyun sayfası."><title>King of Kings | Resmî Oyun Sayfası</title>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>King of Kings – Resmî Oyun Sayfası</title>
+<meta name="description" content="King of Kings: kapıcıdan Kralın Kralı'na uzanan bir Android idle oyunu. Çok yakında.">
+<meta name="theme-color" content="#16060a">
+<meta property="og:title" content="King of Kings">
+<meta property="og:description" content="Kapıcıdan Kralın Kralı'na. Android için geliştirilen idle oyunu, çok yakında.">
+<meta property="og:image" content="assets/logo.webp">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap">
 <style>
-:root{--bg:#17070b;--panel:#210a11;--gold:#d9a94f;--light:#f0cf8b;--muted:#c5b3ad;--line:rgba(226,190,135,.2)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f3e8df;font-family:Arial,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button{font:inherit}.container{width:min(1160px,calc(100% - 48px));margin:auto}
-header{height:82px;border-bottom:1px solid var(--line);display:flex;align-items:center;background:#17070b}.header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font:700 16px Georgia;letter-spacing:.13em;color:var(--light)}.brand img{width:50px;height:50px;object-fit:contain}.nav{display:flex;gap:28px;font-size:13px;color:#dfd0c8}.nav a:hover{color:var(--light)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border:1px solid #d7ad62;background:linear-gradient(#e9c77f,#c18b3d);color:#24140d;font-size:11px;font-weight:800;letter-spacing:.06em;box-shadow:0 3px 0 #75491f;border-radius:3px}.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #75491f}.btn.alt{background:transparent;color:var(--light);border-color:#8c683d;box-shadow:none}
-.kicker{color:var(--gold);font-size:10px;font-weight:800;letter-spacing:.22em}.hero{min-height:620px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;padding:55px 0}.hero h1{font:700 clamp(54px,7vw,86px)/.95 Georgia;color:var(--light);letter-spacing:-.04em;margin:20px 0}.hero h1 span{display:block;font-size:.43em;letter-spacing:.17em;color:#f3e8df;margin-top:17px}.hero p{max-width:500px;color:#d1c0b9;font-size:15px;line-height:1.9;margin:0 0 28px}.buttons{display:flex;gap:13px;flex-wrap:wrap}.hero-art{height:500px;display:grid;place-items:center;position:relative;background:radial-gradient(ellipse at center,#4b101d 0%,#2a0a12 48%,#17070b 76%);border-radius:50%}.hero-art img{width:100%;height:100%;object-fit:contain;position:relative;z-index:1;display:block}.hero-art:before{content:"";position:absolute;width:86%;aspect-ratio:1;border:1px solid rgba(216,169,79,.2);border-radius:50%}
-.section{padding:82px 0;border-top:1px solid var(--line)}.intro{display:grid;grid-template-columns:.85fr 1.15fr;gap:25px;align-items:stretch}.logo-box{background:#210911;border:1px solid var(--line);display:grid;place-items:center;min-height:330px;padding:25px}.logo-box img{width:min(310px,100%);max-height:290px;object-fit:contain}
-.paper{position:relative;padding:38px 42px;background:#c49a6b url("assets/cardboard.webp") center/cover no-repeat;border:1px solid #d4b083;color:#352116}.paper:before{content:"";position:absolute;inset:0;background:rgba(225,194,153,.18)}.paper>*{position:relative}.paper .kicker{color:#68401f}.paper h2{font:700 clamp(30px,3.8vw,43px)/1.12 Georgia;margin:12px 0 15px;color:#352116}.paper p{color:#3c2a1d;font-size:14px;line-height:1.9;margin:0}.paper small{display:block;margin-top:22px;padding-top:12px;border-top:1px solid #755637;color:#60401f;font-size:10px;font-weight:800;letter-spacing:.12em}
-.heading{text-align:center;max-width:700px;margin:0 auto 38px}.heading h2{font:700 clamp(32px,4vw,46px) Georgia;color:var(--light);margin:12px 0}.heading p{color:var(--muted);font-size:14px;line-height:1.8;margin:0}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:26px;background:var(--panel);border:1px solid var(--line);min-height:170px}.card .number{font:italic 25px Georgia;color:var(--gold)}.card h3{font:700 20px Georgia;color:#f0d5a6;margin:12px 0 8px}.card p{font-size:13px;line-height:1.8;color:#c6b3ae;margin:0}
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:20px}.gallery article{padding:20px;background:#200910;border:1px solid var(--line)}.gallery img{width:100%;height:290px;object-fit:contain;display:block}.gallery h3{font:700 19px Georgia;color:var(--light);margin:13px 0 4px}.gallery p{font-size:12px;color:var(--muted);margin:0}
-.end{text-align:center;max-width:700px;margin:auto}.end h2{font:700 42px Georgia;color:var(--light);margin:12px 0}.end p{color:var(--muted);margin:0 0 23px}
-footer{border-top:1px solid var(--line);padding:24px 0;color:#a99691;font-size:11px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot strong{color:var(--gold);font:700 13px Georgia;letter-spacing:.14em}
-.music{position:fixed;right:20px;bottom:18px;z-index:10;padding:12px 16px;background:#211018;color:#f1d9b0;border:1px solid #98713f;font-size:11px;font-weight:800;letter-spacing:.07em;cursor:pointer}
-.cookies{position:fixed;z-index:20;left:18px;right:18px;bottom:78px;max-width:720px;margin:auto;padding:20px 22px;background:#211018;border:1px solid #98713f;display:none}.cookies.show{display:block}.cookies h2{font:700 19px Georgia;color:var(--light);margin:0 0 7px}.cookies p{font-size:12px;color:#d1c0b9;line-height:1.7;margin:0 0 14px}.cookie-actions{display:flex;gap:9px;flex-wrap:wrap}.cookie-actions button{padding:10px 13px;background:#d9b56f;border:1px solid #9b7445;color:#24160e;font-size:10px;font-weight:800;cursor:pointer}.cookie-actions .secondary{background:transparent;color:#ead5b4}
-@media(max-width:900px){
-.container{width:calc(100% - 40px)}
-.hero{min-height:auto;grid-template-columns:1fr 1fr;gap:22px;padding:48px 0}
-.hero-art{height:420px}
-.hero h1{font-size:clamp(48px,7vw,68px)}
-.intro{grid-template-columns:.8fr 1.2fr;gap:16px}
-.paper{padding:30px 28px}
-.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+:root{
+  --ink:#16060a;        /* sayfa zemini */
+  --wine:#2a0b13;       /* yüzeyler */
+  --wine-2:#3a1119;
+  --gold:#e2b45c;
+  --gold-soft:#f2d595;
+  --paper:#f4e9d6;      /* ana metin */
+  --muted:#c9b4a8;
+  --line:rgba(226,180,92,.28);
+  --font:"Alegreya",Georgia,"Times New Roman",serif;
 }
-@media(max-width:680px){
-.container{width:calc(100% - 32px)}
-header{height:auto;min-height:68px;padding:10px 0}
-.header-inner{display:flex;flex-wrap:wrap;gap:10px}
-.brand{font-size:13px;gap:8px}
-.brand img{width:40px;height:40px}
-.header-inner>.btn{min-height:38px;padding:0 12px;font-size:10px}
-.nav{order:3;width:100%;display:flex;justify-content:center;gap:clamp(14px,5vw,28px);padding:8px 0 2px;font-size:12px}
-.hero{display:flex;flex-direction:column;padding:24px 0 48px;gap:12px;text-align:center}
-.hero-art{order:0;width:min(100%,360px);height:320px;margin:0 auto}
-.hero-copy{order:1;width:100%}
-.hero h1{font-size:clamp(48px,13vw,68px);margin:12px 0}
-.hero h1 span{font-size:.38em;line-height:1.4}
-.hero p{font-size:14px;line-height:1.75;margin:0 auto 22px;max-width:520px}
-.buttons{justify-content:center;gap:10px}
-.buttons .btn{min-height:43px;padding:0 14px}
-.section{padding:52px 0}
-.intro{grid-template-columns:1fr;gap:14px}
-.logo-box{min-height:220px;padding:20px}
-.logo-box img{width:min(250px,100%);max-height:210px}
-.paper{padding:27px 24px}
-.paper h2{font-size:clamp(27px,8vw,36px)}
-.paper p{font-size:13px}
-.heading{margin-bottom:25px}
-.heading h2{font-size:clamp(29px,8vw,38px)}
-.cards{grid-template-columns:1fr;gap:12px}
-.card{min-height:0;padding:21px}
-.gallery{grid-template-columns:1fr;gap:13px}
-.gallery article{padding:14px}
-.gallery img{height:clamp(190px,62vw,270px)}
-.end h2{font-size:clamp(30px,8vw,38px)}
-footer{padding:20px 0 72px}
-.foot{justify-content:center;text-align:center;gap:8px;flex-direction:column}
-.music{right:12px;bottom:12px;padding:11px 13px;font-size:10px}
-.cookies{left:10px;right:10px;bottom:65px;padding:16px}
-.cookie-actions{display:grid;grid-template-columns:1fr 1fr}
-.cookie-actions button{min-height:42px;padding:9px 7px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--paper);font-family:var(--font);font-size:1.125rem;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--gold-soft)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1080px,100% - 2rem);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#201006;padding:.6rem 1rem;z-index:50}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* üst çubuk */
+header.bar{position:sticky;top:0;z-index:20;background:rgba(22,6,10,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:60px}
+.brand{display:flex;align-items:center;gap:.65rem;text-decoration:none;color:var(--paper);font-weight:800;font-size:1.2rem;letter-spacing:.02em}
+.brand img{width:38px;height:38px;border-radius:9px}
+nav.top{display:none;gap:1.6rem}
+nav.top a{color:var(--muted);text-decoration:none;font-weight:500}
+nav.top a:hover{color:var(--gold-soft)}
+.pill{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--gold);color:var(--gold-soft);border-radius:99px;padding:.25rem .85rem;font-size:.95rem;font-weight:700;white-space:nowrap}
+.pill i{width:.55rem;height:.55rem;border-radius:50%;background:var(--gold);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+
+/* kahraman */
+.hero{position:relative;isolation:isolate;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url(assets/sokak.webp) center 40%/cover}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(22,6,10,.78) 0%,rgba(22,6,10,.86) 60%,var(--ink) 100%)}
+.hero .wrap{display:grid;gap:1.5rem;padding:2.5rem 0 0;justify-items:center;text-align:center}
+.hero .emblem{width:min(260px,64vw);border-radius:22px;box-shadow:0 18px 50px rgba(0,0,0,.55),0 0 0 1px var(--line)}
+h1{font-size:clamp(2.1rem,8.4vw,3.6rem);line-height:1.08;font-weight:800;max-width:15ch;text-wrap:balance}
+.lead{color:var(--muted);max-width:34rem;font-size:1.2rem}
+.cta{display:grid;gap:.7rem;width:min(22rem,100%);justify-items:stretch}
+.btn{display:flex;align-items:center;justify-content:center;gap:.6rem;min-height:52px;padding:.6rem 1.4rem;border-radius:12px;font:700 1.1rem var(--font);text-decoration:none;border:1px solid var(--gold)}
+.btn.main{background:linear-gradient(#f0cb7c,#d5a24a);color:#2a1604;cursor:not-allowed;border-color:#f0cb7c;opacity:.92}
+.btn.ghost{color:var(--gold-soft);background:transparent}
+.btn.ghost:hover{background:rgba(226,180,92,.1)}
+.hint{font-size:.95rem;color:var(--muted)}
+.hero .cast{display:flex;justify-content:center;align-items:flex-end;gap:.5rem;margin-top:.5rem;min-height:140px}
+.hero .cast img{width:clamp(84px,22vw,150px);filter:drop-shadow(0 8px 10px rgba(0,0,0,.6))}
+.hero .cast img:nth-child(2){width:clamp(100px,27vw,180px);margin-inline:-.4rem}
+
+/* bölümler */
+section{padding:3.6rem 0}
+h2{font-size:clamp(1.7rem,6vw,2.4rem);line-height:1.15;font-weight:800;margin-bottom:.8rem;text-wrap:balance}
+.sub{color:var(--muted);max-width:40rem;margin-bottom:2rem}
+
+.how{display:grid;gap:1rem}
+.how div{background:var(--wine);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.3rem 1.4rem}
+.how h3{font-size:1.25rem;color:var(--gold-soft);margin-bottom:.3rem}
+.how p{color:var(--muted)}
+
+/* rütbe merdiveni: gerçek bir sıra olduğu için numaralı */
+.ladder{list-style:none;padding:0;display:grid;gap:.75rem;counter-reset:r}
+.ladder li{display:grid;grid-template-columns:64px 1fr auto;align-items:center;gap:1rem;background:var(--wine);border:1px solid var(--line);border-radius:14px;padding:.7rem 1rem .7rem .8rem}
+.ladder .art{width:64px;height:64px;display:grid;place-items:end center}
+.ladder .art img{max-height:64px;width:auto}
+.ladder .locked img{filter:brightness(0) opacity(.55)}
+.ladder b{display:block;font-size:1.2rem;line-height:1.2}
+.ladder small{color:var(--muted);font-size:.98rem;line-height:1.3;display:block}
+.ladder .tag{font-size:.85rem;font-weight:700;border-radius:99px;padding:.15rem .65rem;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.ladder .now .tag{border-color:var(--gold);color:var(--gold-soft)}
+.ladder .now{border-color:var(--gold);background:linear-gradient(90deg,var(--wine-2),var(--wine))}
+.ladder .q{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;border:1px dashed var(--line);color:var(--muted);font-size:1.6rem}
+
+/* dünyalar */
+.worlds{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+.worlds figure{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:3/4;background:var(--wine)}
+.worlds img{width:100%;height:100%;object-fit:cover}
+.worlds figcaption{position:absolute;inset:auto 0 0 0;padding:2.2rem .9rem .8rem;background:linear-gradient(transparent,rgba(16,4,7,.92));font-weight:700}
+.worlds figcaption span{display:block;font-weight:400;font-size:.95rem;color:var(--muted)}
+
+/* durum */
+.status{display:grid;gap:1.4rem;align-items:center;background:var(--wine);border:1px solid var(--line);border-radius:18px;padding:1.5rem}
+.status img{width:min(220px,60%);margin-inline:auto}
+.status ul{padding-left:1.2rem;color:var(--muted)}
+.status li+li{margin-top:.3rem}
+.status strong{color:var(--paper)}
+
+footer{border-top:1px solid var(--line);padding:2rem 0 2.6rem;color:var(--muted);font-size:1rem}
+footer .wrap{display:grid;gap:1rem}
+footer p+p{font-size:.92rem}
+
+@media (min-width:720px){
+  nav.top{display:flex}
+  .hero .wrap{padding-top:4rem}
+  .how{grid-template-columns:repeat(3,1fr)}
+  .worlds{grid-template-columns:repeat(4,1fr)}
+  .status{grid-template-columns:240px 1fr;padding:2rem 2.4rem}
+  .cta{grid-template-columns:1fr 1fr;width:auto}
+  .btn{padding-inline:2rem}
+  footer .wrap{grid-template-columns:1fr auto;align-items:start}
 }
-@media(max-width:380px){
-.container{width:calc(100% - 24px)}
-.nav{gap:12px;font-size:11px}
-.header-inner>.btn{font-size:9px;padding:0 9px}
-.hero-art{height:275px}
-.buttons{flex-direction:column;align-items:stretch}
-.buttons .btn{width:100%}
-.cookie-actions{grid-template-columns:1fr}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style></head>
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
 <body>
-<header><div class="container header-inner"><a class="brand" href="#anasayfa"><img src="assets/logo.webp" alt="">KING OF KINGS</a><nav class="nav"><a href="#oyun">Oyun hakkında</a><a href="#icerik">İçerik</a><a href="#galeri">Görseller</a></nav><a class="btn" href="#oyun">OYUNU TANI</a></div></header>
-<main>
-<section class="container hero" id="anasayfa"><div class="hero-copy"><div class="kicker">RESMÎ OYUN SAYFASI</div><h1>KING OF<br>KINGS<span>TAHTIN HİKÂYESİ</span></h1><p>Bir kralın simgesi, bir krallığın hikâyesi. King of Kings dünyasını keşfet; oyunla ilgili açıklamaları, yenilikleri ve duyuruları bu sayfadan takip et.</p><div class="buttons"><a class="btn" href="#oyun">OYUN HAKKINDA</a><a class="btn alt" href="#galeri">GÖRSELLERİ İNCELE</a></div></div><div class="hero-art"><img id="kingHero" src="assets/king.webp" alt="King of Kings kral karakteri"></div></section>
-<section class="section" id="oyun"><div class="container intro"><div class="logo-box"><img src="assets/logo.webp" alt="King of Kings oyun logosu"></div><article class="paper"><div class="kicker">KING OF KINGS</div><h2>Krallığın hikâyesine hoş geldin.</h2><p>Bu sayfa King of Kings oyununun resmî tanıtım ve bilgilendirme alanıdır. Oyunla ilgili açıklamalar, yenilikler ve önemli duyurular burada paylaşılacaktır. Yeni bilgiler yayımlandıkça bu bölüm güncellenecektir.</p><small>RESMÎ BİLGİLENDİRME</small></article></div></section>
-<section class="section" id="icerik"><div class="container"><div class="heading"><div class="kicker">OYUN HAKKINDA</div><h2>King of Kings dünyası</h2><p>Oyunun gelişimini ve yayımlanacak içerikleri takip edebileceğin temel başlıklar.</p></div><div class="cards"><article class="card"><div class="number">01</div><h3>Oyun bilgileri</h3><p>King of Kings hakkında resmî açıklamalar ve temel bilgiler bu bölümde yer alacaktır.</p></article><article class="card"><div class="number">02</div><h3>Güncellemeler</h3><p>Yeni sürümler, değişiklikler ve geliştirme sürecine ilişkin duyurular burada paylaşılacaktır.</p></article><article class="card"><div class="number">03</div><h3>Duyurular</h3><p>Önemli haberler ve oyunla ilgili yeni gelişmeler bu sayfadan duyurulacaktır.</p></article></div></div></section>
-<section class="section" id="galeri"><div class="container"><div class="heading"><div class="kicker">GÖRSEL GALERİ</div><h2>King of Kings görselleri</h2><p>Oyunun karakter ve dünya tasarımından seçilmiş görseller.</p></div><div class="gallery"><article><img src="assets/king.webp" alt="Kral karakteri"><h3>Kral karakteri</h3><p>King of Kings karakter tasarımı</p></article><article><img src="assets/dumpster.webp" alt="Kral simgeli konteyner çizimi"><h3>Oyun dünyasından</h3><p>King of Kings görsel arşivi</p></article></div></div></section>
-<section class="section"><div class="container end"><div class="kicker">KING OF KINGS</div><h2>Tahtın hikâyesi burada başlıyor.</h2><p>Oyunla ilgili yeni bilgiler ve duyurular yayımlandığında bu sayfada bulabilirsin.</p><a class="btn" href="#anasayfa">SAYFANIN BAŞINA DÖN</a></div></section>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/logo.webp" alt="" width="38" height="38">King of Kings</a>
+    <nav class="top" aria-label="Sayfa bölümleri">
+      <a href="#oyun">Oyun</a><a href="#rutbeler">Rütbeler</a><a href="#dunyalar">Dünyalar</a><a href="#durum">Geliştirme</a>
+    </nav>
+    <span class="pill"><i></i>Yakında</span>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <img class="emblem" src="assets/logo.webp" alt="King of Kings logosu: taçlı, pelerinli bir kral" width="512" height="512">
+      <h1>Çöp kovasından tahtın başına.</h1>
+      <p class="lead">King of Kings, kapıcı olarak başlayıp Kralın Kralı olmaya çalıştığın bir Android idle oyunu. Dokun, kazan, yatırım yap, terfi et.</p>
+      <div class="cta">
+        <span class="btn main" role="button" aria-disabled="true">Android sürümü yakında</span>
+        <a class="btn ghost" href="#rutbeler">Rütbeleri gör</a>
+      </div>
+      <p class="hint">Oyun şu an geliştirme aşamasında. İndirme bağlantısı hazır olunca burada yayınlanacak.</p>
+      <div class="cast" aria-hidden="true">
+        <img src="assets/kapici.webp" alt="" width="344" height="384">
+        <img src="assets/copcu.webp" alt="" width="365" height="384">
+        <img src="assets/muhtar.webp" alt="" width="320" height="384">
+      </div>
+    </div>
+  </div>
+
+  <section id="oyun">
+    <div class="wrap" id="icerik">
+      <h2>Basit başla, büyük bitir</h2>
+      <p class="sub">Oyun internetsiz oynanır. Her rütbenin kendi mekânı, kendi işleri ve kendi kazanç düzeni var.</p>
+      <div class="how">
+        <div><h3>Dokun ve kazan</h3><p>Karakterine dokunarak para topla. Süpürgeni geliştirdikçe her dokunuş daha çok kazandırır.</p></div>
+        <div><h3>İşlerine yatırım yap</h3><p>Merdiven süpürmekten apartmanı yönetmeye kadar her işi satın al. Sen yokken de kazanmaya devam ederler.</p></div>
+        <div><h3>Terfi et</h3><p>Hedef parayı topla, bir üst rütbeye geç. Yeni mekân, yeni karakter, yeni işler.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rutbeler" style="background:linear-gradient(var(--ink),#1d0a10 50%,var(--ink))">
+    <div class="wrap">
+      <h2>Rütbeler</h2>
+      <p class="sub">Yolculuk apartmanın merdiveninde başlıyor ve tahtta bitiyor. İlk sürümde yalnızca ilk rütbe oynanabilir olacak; diğerleri güncellemelerle açılacak.</p>
+      <ol class="ladder">
+        <li class="now"><span class="art"><img src="assets/kapici.webp" alt="Kapıcı" width="344" height="384"></span><span><b>Kapıcı</b><small>Apartman. Süpür, postayı dağıt, çöpü topla.</small></span><span class="tag">Geliştirmede</span></li>
+        <li><span class="art locked"><img src="assets/copcu.webp" alt="" width="365" height="384"></span><span><b>Çöpçü</b><small>Sokak. Çöpleri karıştır, karton levhayla para iste.</small></span><span class="tag">Planlanıyor</span></li>
+        <li><span class="art locked"><img src="assets/muhtar.webp" alt="" width="320" height="384"></span><span><b>Mahalle Muhtarı</b><small>Pazar yeri. Mahalleyi yönet, işleri çöz.</small></span><span class="tag">Planlanıyor</span></li>
+        <li><span class="art"><span class="q" aria-hidden="true">?</span></span><span><b>Köy Muhtarı</b><small>Çeşmenin başında köyü büyüt.</small></span><span class="tag">Planlanıyor</span></li>
+        <li><span class="art"><span class="q" aria-hidden="true">?</span></span><span><b>Belediye Başkanı</b><small>Şehri yönet.</small></span><span class="tag">Planlanıyor</span></li>
+        <li><span class="art"><span class="q" aria-hidden="true">?</span></span><span><b>Kral, sonra Kralın Kralı</b><small>Tahta çık.</small></span><span class="tag">Planlanıyor</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="dunyalar">
+    <div class="wrap">
+      <h2>Dünyalar</h2>
+      <p class="sub">Her rütbe farklı bir mekânda geçiyor. Bunlar oyunun şu anki arka planları.</p>
+      <div class="worlds">
+        <figure><img src="assets/apartman.webp" alt="Loş ışıklı apartman girişi ve merdiven" loading="lazy"><figcaption>Apartman<span>Kapıcı</span></figcaption></figure>
+        <figure><img src="assets/sokak.webp" alt="Geceleyin dar, boş bir sokak" loading="lazy"><figcaption>Sokak<span>Çöpçü</span></figcaption></figure>
+        <figure><img src="assets/pazar.webp" alt="Renkli tentelerle dolu akşam pazarı" loading="lazy"><figcaption>Pazar<span>Mahalle Muhtarı</span></figcaption></figure>
+        <figure><img src="assets/koy.webp" alt="Gün batımında çeşmeli köy meydanı" loading="lazy"><figcaption>Köy<span>Köy Muhtarı</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="durum" style="padding-top:0">
+    <div class="wrap">
+      <div class="status">
+        <img src="assets/cop.webp" alt="Üzerinde taç işareti olan çöp konteyneri" width="384" height="379" loading="lazy">
+        <div>
+          <h2>Geliştirme durumu</h2>
+          <ul>
+            <li><strong>Platform:</strong> Android</li>
+            <li><strong>Durum:</strong> Test sürümü hazırlanıyor. Henüz herkese açık değil.</li>
+            <li><strong>Fiyat ve yayın tarihi:</strong> Henüz açıklanmadı.</li>
+            <li><strong>Güncellemeler:</strong> Yeni bilgiler bu sayfada yayınlanacak.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
-<button class="music" id="musicToggle" type="button" aria-pressed="false">MÜZİĞİ AÇ</button>
-<aside class="cookies" id="cookiePanel"><h2>Çerez tercihleri</h2><p>Tercihini hatırlamak için zorunlu bir kayıt kullanılır. Bu sayfada reklam veya analiz çerezleri etkin değildir.</p><div class="cookie-actions"><button id="acceptCookies">KABUL ET</button><button class="secondary" id="necessaryCookies">YALNIZCA ZORUNLU</button></div></aside>
-<footer><div class="container foot"><strong>KING OF KINGS</strong><span>© 2026 King of Kings. Tüm hakları saklıdır.</span><a href="#anasayfa">Yukarı çık ↑</a></div></footer>
-<script>
-(()=>{
- const kingImage=document.getElementById('kingHero');
- if(kingImage){
-  const removeBlackBackground=()=>{
-   const w=kingImage.naturalWidth,h=kingImage.naturalHeight;
-   if(!w||!h)return;
-   const canvas=document.createElement('canvas');canvas.width=w;canvas.height=h;
-   const ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.drawImage(kingImage,0,0);
-   const frame=ctx.getImageData(0,0,w,h),px=frame.data,total=w*h,seen=new Uint8Array(total),stack=new Int32Array(total);
-   let top=0;
-   const add=(i)=>{if(i>=0&&i<total&&!seen[i]){const p=i*4;if(px[p]<20&&px[p+1]<20&&px[p+2]<20){seen[i]=1;stack[top++]=i;}}};
-   for(let x=0;x<w;x++){add(x);add((h-1)*w+x)}
-   for(let y=0;y<h;y++){add(y*w);add(y*w+w-1)}
-   while(top){const i=stack[--top],p=i*4;px[p+3]=0;const x=i%w;if(x)add(i-1);if(x<w-1)add(i+1);if(i>=w)add(i-w);if(i<total-w)add(i+w)}
-   ctx.putImageData(frame,0,0);kingImage.src=canvas.toDataURL('image/png');
-  };
-  if(kingImage.complete)removeBlackBackground();else kingImage.addEventListener('load',removeBlackBackground,{once:true});
- }
- const panel=document.getElementById('cookiePanel');
- try{if(!localStorage.getItem('kok-cookie-choice'))panel.classList.add('show')}catch(e){}
- function saveChoice(v){try{localStorage.setItem('kok-cookie-choice',v)}catch(e){}panel.classList.remove('show')}
- document.getElementById('acceptCookies').addEventListener('click',()=>saveChoice('accepted'));
- document.getElementById('necessaryCookies').addEventListener('click',()=>saveChoice('necessary-only'));
- const button=document.getElementById('musicToggle');
- let context=null,master=null,nodes=[],playing=false,interval=null;
- const progressions=[[110,164.81,220],[98,146.83,196],[130.81,196,261.63],[110,164.81,220]];
- function startMusic(){
-  if(playing)return;
-  const Audio=window.AudioContext||window.webkitAudioContext;if(!Audio)return;
-  context=context||new Audio();if(context.state==='suspended')context.resume();
-  master=context.createGain();master.gain.value=.0001;master.connect(context.destination);
-  progressions[0].forEach((hz,i)=>{const osc=context.createOscillator(),gain=context.createGain();osc.type=i===0?'triangle':'sine';osc.frequency.value=hz;gain.gain.value=i===0?.25:.12;osc.connect(gain);gain.connect(master);osc.start();nodes.push(osc)});
-  let chord=0;playing=true;master.gain.setTargetAtTime(.2,context.currentTime,1.4);
-  interval=setInterval(()=>{chord=(chord+1)%progressions.length;nodes.forEach((osc,i)=>osc.frequency.setTargetAtTime(progressions[chord][i],context.currentTime,1))},5000);
-  button.textContent='MÜZİĞİ KAPAT';button.setAttribute('aria-pressed','true');
- }
- function stopMusic(){
-  if(!playing)return;playing=false;if(interval)clearInterval(interval);
-  if(master)master.gain.setTargetAtTime(.0001,context.currentTime,.2);
-  setTimeout(()=>{nodes.forEach(osc=>{try{osc.stop()}catch(e){}});nodes=[]},1000);
-  button.textContent='MÜZİĞİ AÇ';button.setAttribute('aria-pressed','false');
- }
- button.addEventListener('click',()=>playing?stopMusic():startMusic());
- document.addEventListener('pointerdown',e=>{if(e.target!==button&&!playing)startMusic()},{once:true});
-})();
-</script></body></html>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p><strong>King of Kings</strong> · Zyven Studios</p>
+      <p>Bu sayfa çerez kullanmaz ve ziyaretçi bilgisi toplamaz. Yazı tipi Google Fonts üzerinden yüklenir.</p>
+    </div>
+    <p><a href="https://github.com/networkendoria">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>
