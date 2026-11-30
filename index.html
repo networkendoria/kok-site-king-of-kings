@@ -106,6 +106,9 @@ footer{border-top:1px solid var(--line);padding:2rem 0 2.6rem;color:var(--muted)
 footer .wrap{display:grid;gap:1rem}
 footer p+p{font-size:.92rem}
 
+.music{position:fixed;right:1rem;bottom:1rem;z-index:30;display:flex;align-items:center;gap:.5rem;min-height:48px;padding:.4rem 1.1rem;border-radius:99px;border:1px solid var(--gold);background:rgba(42,11,19,.94);color:var(--gold-soft);font:700 1rem var(--font);cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.music[aria-pressed=true]{background:var(--gold);color:#2a1604}
+.music svg{width:20px;height:20px;fill:currentColor}
 @media (min-width:720px){
   nav.top{display:flex}
   .hero .wrap{padding-top:4rem}
@@ -209,7 +212,7 @@ footer p+p{font-size:.92rem}
   </section>
 </main>
 
-<footer>
+<footer style="padding-bottom:5rem">
   <div class="wrap">
     <div>
       <p><strong>King of Kings</strong> · Zyven Studios</p>
@@ -218,5 +221,23 @@ footer p+p{font-size:.92rem}
     <p><a href="https://github.com/networkendoria">GitHub</a></p>
   </div>
 </footer>
+<button class="music" id="music" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v11.3A3.5 3.5 0 1 0 11 17.5V7h7V3z"/></svg><span>Müziği aç</span></button>
+<audio id="track" src="assets/muzik.mp3" loop preload="none"></audio>
+<script>
+(function(){
+  var b=document.getElementById('music'),a=document.getElementById('track'),t=b.querySelector('span');
+  a.volume=.5;
+  function set(on){b.setAttribute('aria-pressed',on);t.textContent=on?'Müziği kapat':'Müziği aç';try{localStorage.setItem('kok-muzik',on?'1':'0')}catch(e){}}
+  b.addEventListener('click',function(){
+    if(a.paused){a.play().then(function(){set(true)}).catch(function(){set(false)})}
+    else{a.pause();set(false)}
+  });
+  // Tarayıcılar kendiliğinden sesi başlatmaya izin vermez; önceki seçim "açık" ise ilk dokunuşta devam eder.
+  try{if(localStorage.getItem('kok-muzik')==='1'){
+    var go=function(){a.play().then(function(){set(true)}).catch(function(){});};
+    addEventListener('pointerdown',go,{once:true});
+  }}catch(e){}
+})();
+</script>
 </body>
 </html>
